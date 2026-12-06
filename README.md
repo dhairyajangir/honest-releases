@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://beinghonest.here/assets/logo.svg" alt="HONEST." width="460" />
+</p>
+
 # HONEST Releases
 
 Public binary releases for **HONEST** (macOS Apple Silicon & Windows x64).
