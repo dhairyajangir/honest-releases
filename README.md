@@ -2,4 +2,29 @@
 
 Public binary releases for **HONEST** (macOS Apple Silicon & Windows x64).
 
-Download and pricing: https://beinghonest.here
+- **Website & Pricing:** https://beinghonest.here
+- **Support & Enterprise:** hello@beinghonest.here
+- **Legal & EULA:** https://beinghonest.here/legal.html
+
+## Latest Release (`v1.5.10`)
+
+- **macOS Terminal Installer:**
+  ```bash
+  curl -fsSL https://beinghonest.here/install.sh | sh
+  ```
+- **Windows PowerShell Installer:**
+  ```powershell
+  irm https://beinghonest.here/install.ps1 | iex
+  ```
+- **macOS (Apple Silicon):** `honest-1.5.10-arm64.dmg`
+- **Windows (x64):** `honest-1.5.10.Setup.exe`
+
+## Plans
+
+- **Starter (`$9/mo`, 150 requests/mo):** One-shot `Cmd+Enter` capture & solve, top-aligned stealth Teleprompter, bundled AI.
+- **Pro (`$24/mo`, 1,000 requests/mo):** Everything in Starter, plus priority reasoning models, Auto-Write, Caps Lock LED signaling, and session memory.
+- **Special / Enterprise (`Custom`):** Custom monthly caps and team licensing via `hello@beinghonest.here`.
+
+## License
+
+Proprietary Commercial Software — All Rights Reserved. See https://beinghonest.here/legal.html and https://beinghonest.here/terms.html.
