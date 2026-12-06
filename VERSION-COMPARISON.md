@@ -1,0 +1,82 @@
+# HONEST — Complete Version Comparison (`v0.0.1` → `v1.5.10`)
+
+A complete feature, visual, security, and architecture comparison across all **21 HONEST releases** from `v0.0.1` to `v1.5.10`.
+
+---
+
+## 1. Version Progression Line Chart (`v0.0.1` → `v1.5.10`)
+
+```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'background': 'transparent', 'xyChart': {'backgroundColor': 'transparent', 'titleColor': '#f5f5f5', 'xAxisLabelColor': '#a1a1aa', 'yAxisLabelColor': '#a1a1aa', 'xAxisTitleColor': '#a1a1aa', 'yAxisTitleColor': '#a1a1aa', 'xAxisTickColor': '#52525b', 'yAxisTickColor': '#52525b', 'xAxisLineColor': '#3f3f46', 'yAxisLineColor': '#3f3f46', 'plotColorPalette': '#f5f5f5, #e5ded1, #71717a'}}}}%%
+xychart-beta
+  title "HONEST Release Progression (Score / 10)"
+  x-axis ["v0.0.1", "v0.0.2", "v0.0.5", "v0.0.8", "v0.0.9", "v0.1.0", "v1.5.0", "v1.5.2", "v1.5.5", "v1.5.7", "v1.5.8", "v1.5.9", "v1.5.10"]
+  y-axis "Score (0-10)" 0 --> 10
+  line [3.0, 4.0, 5.8, 6.6, 7.2, 8.4, 8.9, 9.2, 9.4, 9.5, 9.6, 9.7, 9.9]
+  line [4.0, 5.0, 6.5, 7.0, 7.5, 8.5, 8.8, 9.0, 9.1, 9.3, 9.6, 9.8, 9.9]
+  line [3.0, 3.5, 4.5, 5.2, 5.8, 6.5, 7.8, 8.3, 8.8, 9.0, 9.2, 9.6, 9.9]
+```
+
+> Lines (top to bottom at `v1.5.10`): **Responsiveness & Speed**, **Cost Efficiency**, **Security & Reliability**.
+
+---
+
+## 2. Feature-by-Feature Release Matrix (`v0.0.1` → `v1.5.10`)
+
+| Version | Capture & AI Routing | UI & Visual Appearance | Platform & Delivery | Billing, Security & License |
+|---|---|---|---|---|
+| **`v1.5.10`** *(Latest)* | **One-shot `/usr/sbin/screencapture`** on macOS (zero Screen Recording prompts or `GetDisplayMedia`) | Monochrome obsidian site, direct `mailto:` **Get Support**, clean `HelpView` | Public `honest-releases` `.dmg` & `.Setup.exe`, `beinghonest.here/latest.json` | Renderer `sandbox: true`, IPC allowlists, `0o600` credentials, Pages `_headers`, **Proprietary (`UNLICENSED`)** |
+| **`v1.5.9`** | Bundled AI strictly via `/api/ai/proxy` (DeepSeek) + proxy metering & refunds | `docs/success.html` retry polling | Zero embedded provider keys in `app.asar` | CI/Release `app.asar` secret scanner, strict Dodo `product_id` mapping, `payment_links` D1 table |
+| **`v1.5.8`** | Paid-only enforcement + Starter/Pro gates (`Auto-Write`, `Caps Lock LED`, `Session memory`) | Full **`HonestApp` / `window.honest`** rebrand | Public `honest-releases` repo + Windows `install.ps1` CLI installer | **Dodo Payments** checkout & Standard Webhooks (`4% + $0.40`), `X-Honest-Plan` |
+| **`v1.5.7`** | `HONEST-XXXX-XXXX-XXXX` license key unlock + OCR → DeepSeek proxy | `beinghonest.here` launch, ASCII waves hero, flat obsidian pricing cards | macOS `install.sh` + Cloudflare Pages + Workers + D1 (`honest-billing`) | Initial Stripe paywall & monthly quota enforcement (`150` Starter / `1,000` Pro) |
+| **`v1.5.6`** | Exam-mode zero-audio gating (`Cmd+Enter` screenshot-only workflow) | Exam empty state prompt (`Cmd+Enter` guidance) | macOS + Windows builds | `85 / 85` unit tests passing |
+| **`v1.5.5`** | One-shot screenshots + `ocr-darwin` (Apple Vision) | Refined stealth overlay properties | Post-package `codesign --deep --strict` verification on macOS | Strict macOS binary signature verification |
+| **`v1.5.4`** | Removed macOS screen-sharing handler (`setDisplayMediaRequestHandler` skipped on Darwin) | Same as `v1.5.3` | macOS signing config | Reduced macOS permission surface |
+| **`v1.5.3`** | Strictly one-shot on-demand screenshots (no continuous background capture) | Clean status updates during capture | macOS + Windows | Privacy-first on-demand capture |
+| **`v1.5.2`** | Top-aligned Teleprompter + opacity hotkeys (`Cmd+Shift+=/-`) | **Circular update progress ring**, custom DMG background, animated ASCII hero | Custom macOS DMG + Windows installer | In-app update progress UI |
+| **`v1.5.1`** | Same as `v1.5.0` | Same as `v1.5.0` | **Portable Windows `.zip`** + CI code-signing support | Multi-artifact Windows CI |
+| **`v1.5.0`** | DeepSeek / Gemini / Groq / OpenRouter / xAI routing | **Minimalist UI redesign**, hover opacity, borderless stealth window | macOS + Windows | Enabled Electron `contextIsolation: true` |
+| **`v0.1.0`** | Whisper-turbo / Gemini Flash STT + DeepSeek Exam routing | Full-stage Teleprompter | Cross-platform desktop | `8/10` responsiveness |
+| **`v0.0.9`** | Adaptive **Session Memory** across turns | **Right-to-left (`←`) Teleprompter** ticker | Cross-platform desktop | Local session history storage |
+| **`v0.0.8`** | Bulletproof screen capture fallbacks | Status indicators | macOS + Windows | Improved capture reliability |
+| **`v0.0.7`** | **Optional BYOK API Keys** in Settings | Settings key management UI | macOS + Windows | Local credential storage |
+| **`v0.0.6`** | Start session reliability fix | App startup polish | macOS + Windows | Stability fixes |
+| **`v0.0.5`** | Zero-setup global keys + **Windows OCR** (`Windows.Media.Ocr`) | Unified dark UI | macOS + Windows | Cross-platform native OCR |
+| **`v0.0.4`** | Same as `v0.0.3` | **Global HONEST favicon & app icons** | macOS + Windows | Brand identity alignment |
+| **`v0.0.3`** | **Packaged Windows Auto-Write** | Auto-Write progress bar | Windows `.Setup.exe` | Focus-aware typing safety |
+| **`v0.0.2`** | **One-click in-app auto-updater** | Update banner in `AppHeader` | GitHub Releases updater | Automated DMG / Squirrel install |
+| **`v0.0.1`** | Initial Electron AI assistant + Caps Lock LED signaling | Initial floating overlay | Initial GitHub Actions CI/Release | First packaged build |
+
+---
+
+## 3. Visual & UX Evolution
+
+1. **Desktop App (`v0.0.1` → `v1.5.10`)**:
+   - **Early (`v0.0.1`–`v0.1.0`)**: Standard floating Electron overlay with basic shortcut controls, evolving into the right-to-left (`←`) **Teleprompter** (`v0.0.9`–`v0.1.0`) so eyes stay locked on a single top-center angle.
+   - **Minimalist Redesign (`v1.5.0`–`v1.5.2`)**: Stripped visual noise with hover opacity, borderless stealth framing (hidden from Dock, `Cmd+Tab`, Mission Control, and screen sharing), circular update ring, and opacity hotkeys.
+   - **Commercial Polish (`v1.5.7`–`v1.5.10`)**: Unified License Key activation in `MainView`, `HonestApp` / `window.honest` rebrand, direct `Get Support` (`mailto:hello@beinghonest.here`) in `HelpView`, and clean `Cmd+Enter` screenshot-first UX without macOS Screen Recording popups.
+2. **Website (`beinghonest.here`)**:
+   - **Typography & Palette**: Monochrome obsidian (`#090909`), `Bricolage Grotesque` + `Instrument Serif` italic accent + `Geist` / `Geist Mono`, animated ASCII wave hero (`ascii-waves.js`), OS-aware `macOS` / `Windows` download & CLI installer toggle (`install.sh` / `install.ps1`), flat-edge 3-column pricing grid, and transparent payment status page (`success.html`).
+
+---
+
+## 4. System Architecture
+
+```mermaid
+flowchart LR
+  User["Desktop App (macOS / Windows)"] -->|"1. Cmd+Enter Screenshot (One-Shot)"| OCR["Native OCR (Apple Vision / Windows.Media.Ocr)"]
+  OCR -->|"2. Prompt + OCR Text + License Key"| Worker["Cloudflare Worker (api.beinghonest.here)"]
+  Worker -->|"3. Atomic Quota Check & Metering"| D1[("Cloudflare D1 (honest-billing)")]
+  Worker -->|"4. Proxied Inference"| AI["DeepSeek API (deepseek-chat / reasoner)"]
+  Site["Website (beinghonest.here · CF Pages)"] -->|"5. Checkout"| Dodo["Dodo Payments"]
+  Dodo -->|"6. Signed Webhook (HMAC-SHA256)"| Worker
+  Worker -->|"7. License Email (hello@beinghonest.here)"| Email["Cloudflare Email Service"]
+  User -->|"8. Check Updates (latest.json)"| Site
+  User -->|"9. Download Binary"| Releases["dhairyajangir/honest-releases"]
+```
+
+### Key Architectural Guarantees
+- **Zero Embedded Secrets (`v1.5.9+`)**: No AI provider keys ship inside `app.asar`; CI/Release runs `scan-packaged-secrets.js` on every build.
+- **Sandboxed Desktop Runtime (`v1.5.10`)**: `nodeIntegration: false`, `contextIsolation: true`, `sandbox: true`, explicit IPC channel allowlists in `preload.js`, `openExternal` protocol validation (`https:`, `http:`, `mailto:`), and `0o600` local credential file permissions.
+- **Server-Side Metering & Transactional Email**: Cloudflare Worker atomically increments `used_this_period` in D1 (refunding on upstream errors), enforces Starter (`150/mo`) vs. Pro (`1,000/mo`) limits, and emails license keys from `hello@beinghonest.here` via Cloudflare Email Service.
+- **Private Source, Public Binaries**: Source code stays private in `dhairyajangir/honest`, while compiled `.dmg` and `.Setup.exe` installers are served publicly from `dhairyajangir/honest-releases` via `https://beinghonest.here/latest.json`.
