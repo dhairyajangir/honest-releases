@@ -1,31 +1,32 @@
-# HONEST — Complete Version Comparison (`v0.0.1` → `v1.5.10`)
+# HONEST — Complete Version Comparison (`v0.0.1` → `v1.5.11`)
 
-A complete feature, visual, security, and architecture comparison across all **21 HONEST releases** from `v0.0.1` to `v1.5.10`.
+A complete feature, visual, security, and architecture comparison across all **22 HONEST releases** from `v0.0.1` to `v1.5.11`.
 
 ---
 
-## 1. Version Progression Line Chart (`v0.0.1` → `v1.5.10`)
+## 1. Version Progression Line Chart (`v0.0.1` → `v1.5.11`)
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'background': 'transparent', 'xyChart': {'backgroundColor': 'transparent', 'titleColor': '#f5f5f5', 'xAxisLabelColor': '#a1a1aa', 'yAxisLabelColor': '#a1a1aa', 'xAxisTitleColor': '#a1a1aa', 'yAxisTitleColor': '#a1a1aa', 'xAxisTickColor': '#52525b', 'yAxisTickColor': '#52525b', 'xAxisLineColor': '#3f3f46', 'yAxisLineColor': '#3f3f46', 'plotColorPalette': '#f5f5f5, #e5ded1, #71717a'}}}}%%
 xychart-beta
   title "HONEST Release Progression (Score / 10)"
-  x-axis ["v0.0.1", "v0.0.2", "v0.0.5", "v0.0.8", "v0.0.9", "v0.1.0", "v1.5.0", "v1.5.2", "v1.5.5", "v1.5.7", "v1.5.8", "v1.5.9", "v1.5.10"]
+  x-axis ["v0.0.1", "v0.0.2", "v0.0.5", "v0.0.8", "v0.0.9", "v0.1.0", "v1.5.0", "v1.5.2", "v1.5.5", "v1.5.7", "v1.5.8", "v1.5.9", "v1.5.10", "v1.5.11"]
   y-axis "Score (0-10)" 0 --> 10
-  line [3.0, 4.0, 5.8, 6.6, 7.2, 8.4, 8.9, 9.2, 9.4, 9.5, 9.6, 9.7, 9.9]
-  line [4.0, 5.0, 6.5, 7.0, 7.5, 8.5, 8.8, 9.0, 9.1, 9.3, 9.6, 9.8, 9.9]
-  line [3.0, 3.5, 4.5, 5.2, 5.8, 6.5, 7.8, 8.3, 8.8, 9.0, 9.2, 9.6, 9.9]
+  line [3.0, 4.0, 5.8, 6.6, 7.2, 8.4, 8.9, 9.2, 9.4, 9.5, 9.6, 9.7, 9.9, 10.0]
+  line [4.0, 5.0, 6.5, 7.0, 7.5, 8.5, 8.8, 9.0, 9.1, 9.3, 9.6, 9.8, 9.9, 10.0]
+  line [3.0, 3.5, 4.5, 5.2, 5.8, 6.5, 7.8, 8.3, 8.8, 9.0, 9.2, 9.6, 9.9, 10.0]
 ```
 
-> Lines (top to bottom at `v1.5.10`): **Responsiveness & Speed**, **Cost Efficiency**, **Security & Reliability**.
+> Lines (top to bottom at `v1.5.11`): **Responsiveness & Speed**, **Cost Efficiency**, **Security & Reliability**.
 
 ---
 
-## 2. Feature-by-Feature Release Matrix (`v0.0.1` → `v1.5.10`)
+## 2. Feature-by-Feature Release Matrix (`v0.0.1` → `v1.5.11`)
 
 | Version | Capture & AI Routing | UI & Visual Appearance | Platform & Delivery | Billing, Security & License |
 |---|---|---|---|---|
-| **`v1.5.10`** *(Latest)* | **One-shot `/usr/sbin/screencapture`** on macOS (zero Screen Recording prompts or `GetDisplayMedia`) | Monochrome obsidian site, direct `mailto:` **Get Support**, clean `HelpView` | Public `honest-releases` `.dmg` & `.Setup.exe`, `beinghonest.here/latest.json` | Renderer `sandbox: true`, IPC allowlists, `0o600` credentials, Pages `_headers`, **Proprietary (`UNLICENSED`)** |
+| **`v1.5.11`** *(Latest)* | **Zero audio/screen-share hooks** (removed `SystemAudioDump`, audio entitlements & display-media picker); **server DeepSeek default only** (removed BYOK, Cloud AI, Local AI) | **`Exam Assistant` default**, mandatory first-launch license screen, top-left **`Download Update`** button + **Settings → App Updates** | In-place **Download Update** installer flow + `honest-1.5.11-arm64.dmg` & `honest-1.5.11.Setup.exe` | **Strict license key gate** on launch, onboarding, & sessions (`HONEST-XXXX-XXXX-XXXX`) |
+| **`v1.5.10`** | **One-shot `/usr/sbin/screencapture`** on macOS (zero Screen Recording prompts or `GetDisplayMedia`) | Monochrome obsidian site, direct `mailto:` **Get Support**, clean `HelpView` | Public `honest-releases` `.dmg` & `.Setup.exe`, `beinghonest.here/latest.json` | Renderer `sandbox: true`, IPC allowlists, `0o600` credentials, Pages `_headers`, **Proprietary (`UNLICENSED`)** |
 | **`v1.5.9`** | Bundled AI strictly via `/api/ai/proxy` (DeepSeek) + proxy metering & refunds | `docs/success.html` retry polling | Zero embedded provider keys in `app.asar` | CI/Release `app.asar` secret scanner, strict Dodo `product_id` mapping, `payment_links` D1 table |
 | **`v1.5.8`** | Paid-only enforcement + Starter/Pro gates (`Auto-Write`, `Caps Lock LED`, `Session memory`) | Full **`HonestApp` / `window.honest`** rebrand | Public `honest-releases` repo + Windows `install.ps1` CLI installer | **Dodo Payments** checkout & Standard Webhooks (`4% + $0.40`), `X-Honest-Plan` |
 | **`v1.5.7`** | `HONEST-XXXX-XXXX-XXXX` license key unlock + OCR → DeepSeek proxy | `beinghonest.here` launch, ASCII waves hero, flat obsidian pricing cards | macOS `install.sh` + Cloudflare Pages + Workers + D1 (`honest-billing`) | Initial Stripe paywall & monthly quota enforcement (`150` Starter / `1,000` Pro) |

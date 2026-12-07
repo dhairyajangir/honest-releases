@@ -8,10 +8,10 @@ Public binary releases for **HONEST** (macOS Apple Silicon & Windows x64).
 
 - **Website & Pricing:** https://beinghonest.here
 - **Support & Enterprise:** hello@beinghonest.here
-- **Version Comparison (`v0.0.1` → `v1.5.10`):** [VERSION-COMPARISON.md](./VERSION-COMPARISON.md)
+- **Version Comparison (`v0.0.1` → `v1.5.11`):** [VERSION-COMPARISON.md](./VERSION-COMPARISON.md)
 - **Legal & EULA:** https://beinghonest.here/legal.html
 
-## Latest Release (`v1.5.10`)
+## Latest Release (`v1.5.11`)
 
 - **macOS Terminal Installer:**
   ```bash
@@ -21,8 +21,8 @@ Public binary releases for **HONEST** (macOS Apple Silicon & Windows x64).
   ```powershell
   irm https://beinghonest.here/install.ps1 | iex
   ```
-- **macOS (Apple Silicon):** [honest-1.5.10-arm64.dmg](https://github.com/dhairyajangir/honest-releases/releases/download/v1.5.10/honest-1.5.10-arm64.dmg)
-- **Windows (x64):** [honest-1.5.10.Setup.exe](https://github.com/dhairyajangir/honest-releases/releases/download/v1.5.10/honest-1.5.10.Setup.exe)
+- **macOS (Apple Silicon):** [honest-1.5.11-arm64.dmg](https://github.com/dhairyajangir/honest-releases/releases/download/v1.5.11/honest-1.5.11-arm64.dmg)
+- **Windows (x64):** [honest-1.5.11.Setup.exe](https://github.com/dhairyajangir/honest-releases/releases/download/v1.5.11/honest-1.5.11.Setup.exe)
 
 ## Plans
 
