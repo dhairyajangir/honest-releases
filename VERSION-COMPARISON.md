@@ -1,10 +1,10 @@
-# HONEST — Complete Version Comparison (`v0.0.1` → `v1.5.11`)
+# HONEST — Complete Version Comparison (`v0.0.1` → `v1.5.12`)
 
-A complete feature, visual, security, and architecture comparison across all **22 HONEST releases** from `v0.0.1` to `v1.5.11`.
+A complete feature, visual, security, and architecture comparison across all **23 HONEST releases** from `v0.0.1` to `v1.5.11`.
 
 ---
 
-## 1. Version Progression Line Chart (`v0.0.1` → `v1.5.11`)
+## 1. Version Progression Line Chart (`v0.0.1` → `v1.5.12`)
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'background': 'transparent', 'xyChart': {'backgroundColor': 'transparent', 'titleColor': '#f5f5f5', 'xAxisLabelColor': '#a1a1aa', 'yAxisLabelColor': '#a1a1aa', 'xAxisTitleColor': '#a1a1aa', 'yAxisTitleColor': '#a1a1aa', 'xAxisTickColor': '#52525b', 'yAxisTickColor': '#52525b', 'xAxisLineColor': '#3f3f46', 'yAxisLineColor': '#3f3f46', 'plotColorPalette': '#f5f5f5, #e5ded1, #71717a'}}}}%%
@@ -21,7 +21,7 @@ xychart-beta
 
 ---
 
-## 2. Feature-by-Feature Release Matrix (`v0.0.1` → `v1.5.11`)
+## 2. Feature-by-Feature Release Matrix (`v0.0.1` → `v1.5.12`)
 
 | Version | Capture & AI Routing | UI & Visual Appearance | Platform & Delivery | Billing, Security & License |
 |---|---|---|---|---|
