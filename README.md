@@ -9,10 +9,10 @@ Public binary releases for **HONEST** (macOS Apple Silicon & Windows x64) — **
 - **Source Code:** https://github.com/dhairyajangir/honest
 - **Website:** https://beinghonest.here
 - **Support:** hello@beinghonest.here
-- **Version Comparison (`v0.0.1` → `v1.6.0`):** [VERSION-COMPARISON.md](./VERSION-COMPARISON.md)
+- **Version Comparison (`v0.0.1` → `v1.6.1`):** [VERSION-COMPARISON.md](./VERSION-COMPARISON.md)
 - **License (MIT):** https://github.com/dhairyajangir/honest/blob/main/LICENSE
 
-## Latest Release (`v1.6.0`)
+## Latest Release (`v1.6.1`)
 
 - **macOS Terminal Installer:**
   ```bash
@@ -22,8 +22,8 @@ Public binary releases for **HONEST** (macOS Apple Silicon & Windows x64) — **
   ```powershell
   irm https://beinghonest.here/install.ps1 | iex
   ```
-- **macOS (Apple Silicon, Signed & Apple-Notarized):** [honest-1.6.0-arm64.dmg](https://github.com/dhairyajangir/honest-releases/releases/download/v1.6.0/honest-1.6.0-arm64.dmg)
-- **Windows (x64):** [honest-1.6.0.Setup.exe](https://github.com/dhairyajangir/honest-releases/releases/download/v1.6.0/honest-1.6.0.Setup.exe)
+- **macOS (Apple Silicon, Signed & Apple-Notarized):** [honest-1.6.1-arm64.dmg](https://github.com/dhairyajangir/honest-releases/releases/download/v1.6.1/honest-1.6.1-arm64.dmg)
+- **Windows (x64):** [honest-1.6.1.Setup.exe](https://github.com/dhairyajangir/honest-releases/releases/download/v1.6.1/honest-1.6.1.Setup.exe)
 
 ## Bring Your Own Key (BYOK) & Local AI
 

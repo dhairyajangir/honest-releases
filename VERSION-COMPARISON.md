@@ -1,31 +1,32 @@
-# HONEST — Complete Version Comparison (`v0.0.1` → `v1.6.0`)
+# HONEST — Complete Version Comparison (`v0.0.1` → `v1.6.1`)
 
-A complete feature, visual, security, and architecture comparison across HONEST releases from `v0.0.1` to `v1.6.0`.
+A complete feature, visual, security, and architecture comparison across HONEST releases from `v0.0.1` to `v1.6.1`.
 
 ---
 
-## 1. Version Progression Line Chart (`v0.0.1` → `v1.6.0`)
+## 1. Version Progression Line Chart (`v0.0.1` → `v1.6.1`)
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'background': 'transparent', 'xyChart': {'backgroundColor': 'transparent', 'titleColor': '#f5f5f5', 'xAxisLabelColor': '#a1a1aa', 'yAxisLabelColor': '#a1a1aa', 'xAxisTitleColor': '#a1a1aa', 'yAxisTitleColor': '#a1a1aa', 'xAxisTickColor': '#52525b', 'yAxisTickColor': '#52525b', 'xAxisLineColor': '#3f3f46', 'yAxisLineColor': '#3f3f46', 'plotColorPalette': '#f5f5f5, #e5ded1, #71717a'}}}}%%
 xychart-beta
   title "HONEST Release Progression (Score / 10)"
-  x-axis ["v0.0.1", "v0.0.5", "v0.1.0", "v1.5.0", "v1.5.5", "v1.5.10", "v1.5.11", "v1.5.13", "v1.5.14", "v1.6.0"]
+  x-axis ["v0.0.1", "v0.0.5", "v0.1.0", "v1.5.0", "v1.5.5", "v1.5.10", "v1.5.11", "v1.5.14", "v1.6.0", "v1.6.1"]
   y-axis "Score (0-10)" 0 --> 10
   line [3.0, 5.8, 8.4, 8.9, 9.4, 9.9, 10.0, 10.0, 10.0, 10.0]
   line [4.0, 6.5, 8.5, 8.8, 9.1, 9.9, 10.0, 10.0, 10.0, 10.0]
   line [3.0, 4.5, 6.5, 7.8, 8.8, 9.9, 10.0, 10.0, 10.0, 10.0]
 ```
 
-> Lines (top to bottom at `v1.6.0`): **Responsiveness & Speed**, **Cost Efficiency**, **Security & Reliability**.
+> Lines (top to bottom at `v1.6.1`): **Responsiveness & Speed**, **Cost Efficiency**, **Security & Reliability**.
 
 ---
 
-## 2. Feature-by-Feature Release Matrix (`v0.0.1` → `v1.6.0`)
+## 2. Feature-by-Feature Release Matrix (`v0.0.1` → `v1.6.1`)
 
 | Version | Capture & AI Routing | UI & Visual Appearance | Platform & Delivery | Billing, Security & License |
 |---|---|---|---|---|
-| **`v1.6.0`** *(Latest)* | **BYOK & All AI Providers Restored** (Gemini multi-key, Groq, OpenRouter, DeepSeek, xAI, OpenAI, Local AI) | Restored **Cloud / API** & **Local AI** toggle + **Settings → API Keys** + **App Updates** | Signed & **Apple-Notarized** `honest-1.6.0-arm64.dmg` + `honest-1.6.0.Setup.exe` | **100% Free & Open Source (MIT)**; removed all paywalls & license gates |
+| **`v1.6.1`** *(Latest)* | **Working Local AI (`llama.cpp` + on-device OCR fallback)**, optional `mmproj`, **Profile-Adaptive AI Customization** synced with Session Mode | Redesigned two-column **AI Customization**, icon-only top-left update button w/ animated green check, working GitHub button, **App Updates** moved to bottom of Settings | Signed & **Apple-Notarized** `honest-1.6.1-arm64.dmg` + `honest-1.6.1.Setup.exe` | **100% Free & Open Source (MIT)**; zero silent telemetry, strict CSP, `8s` capture timeout, `render-process-gone` self-heal, opt-in crash log reporting |
+| **`v1.6.0`** | **BYOK & All AI Providers Restored** (Gemini multi-key, Groq, OpenRouter, DeepSeek, xAI, OpenAI, Local AI) | Restored **Cloud / API** & **Local AI** toggle + **Settings → API Keys** + **App Updates** | Signed & **Apple-Notarized** `honest-1.6.0-arm64.dmg` + `honest-1.6.0.Setup.exe` | **100% Free & Open Source (MIT)**; removed all paywalls & license gates |
 | **`v1.5.14`** | Whole-screen `-x` capture | **Zero-click Hover Preview** (`Teleprompter`, `Shorter`, `Bullets`, `Simpler`, `Copy`, `Auto-Write`) + sticky defaults | Apple-notarized & stapled `.dmg` | Inside-out hardened runtime signing (`9PPPUAUX9V`) |
 | **`v1.5.13`** | **Whole-screen silent `-x` capture** (no cursor selection) | Clean full-display capture | `Developer ID Application` signed (`9PPPUAUX9V`) | Persistent macOS Screen Recording permissions across builds |
 | **`v1.5.12`** | Interactive `-i` fallback on macOS | Inline **Open Screen Recording Settings** button | macOS + Windows + restored ASCII wave website | Capture telemetry (`error_logs`) |
@@ -65,19 +66,19 @@ xychart-beta
 
 ---
 
-## 4. System Architecture (`v1.6.0` Open Source)
+## 4. System Architecture (`v1.6.1` Open Source)
 
 ```mermaid
 flowchart LR
   User["Desktop App (macOS / Windows)"] -->|"1. Cmd+Enter Screenshot (One-Shot)"| OCR["Native OCR (Apple Vision / Windows.Media.Ocr)"]
   OCR -->|"2a. Direct BYOK Request"| Providers["Gemini / Groq / OpenRouter / DeepSeek / xAI / OpenAI"]
-  OCR -->|"2b. Offline Mode"| Local["Local AI (Ollama / Whisper)"]
+  OCR -->|"2b. Offline Mode"| Local["Local AI (llama.cpp + On-Device OCR Fallback)"]
   User -->|"3. Check Updates (latest.json)"| Site["beinghonest.here (CF Pages)"]
   User -->|"4. Download Binary"| Releases["dhairyajangir/honest-releases"]
 ```
 
 ### Key Architectural Guarantees
 - **100% Free & Open Source (MIT `v1.6.0+`)**: Full source code is public at `dhairyajangir/honest` with zero embedded API keys, subscriptions, or paywalls.
-- **Sandboxed Desktop Runtime**: `nodeIntegration: false`, `contextIsolation: true`, `sandbox: true`, explicit IPC channel allowlists in `preload.js`, `openExternal` protocol validation (`https:`, `http:`, `mailto:`), and `0o600` local credential file permissions (encrypted via OS keychain when available).
-- **Direct BYOK & Offline Local AI**: Requests go directly from your machine to your chosen provider using your own API keys, or stay 100% offline via Local AI.
+- **Sandboxed Desktop Runtime**: `nodeIntegration: false`, `contextIsolation: true`, `sandbox: true`, explicit IPC channel allowlists in `preload.js`, `openExternal` protocol validation (`https:`, `http:`, `mailto:`), stricter CSP, `setPermissionRequestHandler` lockdown, and `0o600` local credential file permissions (encrypted via OS keychain when available).
+- **Direct BYOK & Offline Local AI**: Requests go directly from your machine to your chosen provider using your own API keys, or stay 100% offline via Local AI (`llama.cpp` + on-device OCR fallback).
 - **Signed & Apple-Notarized macOS Distribution**: Compiled `.dmg` and `.Setup.exe` installers are served publicly from `dhairyajangir/honest-releases` via `https://beinghonest.here/latest.json`.
