@@ -1,31 +1,35 @@
-# HONEST — Complete Version Comparison (`v0.0.1` → `v1.5.14`)
+# HONEST — Complete Version Comparison (`v0.0.1` → `v1.6.0`)
 
-A complete feature, visual, security, and architecture comparison across all **25 HONEST releases** from `v0.0.1` to `v1.5.11`.
+A complete feature, visual, security, and architecture comparison across HONEST releases from `v0.0.1` to `v1.6.0`.
 
 ---
 
-## 1. Version Progression Line Chart (`v0.0.1` → `v1.5.14`)
+## 1. Version Progression Line Chart (`v0.0.1` → `v1.6.0`)
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'background': 'transparent', 'xyChart': {'backgroundColor': 'transparent', 'titleColor': '#f5f5f5', 'xAxisLabelColor': '#a1a1aa', 'yAxisLabelColor': '#a1a1aa', 'xAxisTitleColor': '#a1a1aa', 'yAxisTitleColor': '#a1a1aa', 'xAxisTickColor': '#52525b', 'yAxisTickColor': '#52525b', 'xAxisLineColor': '#3f3f46', 'yAxisLineColor': '#3f3f46', 'plotColorPalette': '#f5f5f5, #e5ded1, #71717a'}}}}%%
 xychart-beta
   title "HONEST Release Progression (Score / 10)"
-  x-axis ["v0.0.1", "v0.0.2", "v0.0.5", "v0.0.8", "v0.0.9", "v0.1.0", "v1.5.0", "v1.5.2", "v1.5.5", "v1.5.7", "v1.5.8", "v1.5.9", "v1.5.10", "v1.5.11"]
+  x-axis ["v0.0.1", "v0.0.5", "v0.1.0", "v1.5.0", "v1.5.5", "v1.5.10", "v1.5.11", "v1.5.13", "v1.5.14", "v1.6.0"]
   y-axis "Score (0-10)" 0 --> 10
-  line [3.0, 4.0, 5.8, 6.6, 7.2, 8.4, 8.9, 9.2, 9.4, 9.5, 9.6, 9.7, 9.9, 10.0]
-  line [4.0, 5.0, 6.5, 7.0, 7.5, 8.5, 8.8, 9.0, 9.1, 9.3, 9.6, 9.8, 9.9, 10.0]
-  line [3.0, 3.5, 4.5, 5.2, 5.8, 6.5, 7.8, 8.3, 8.8, 9.0, 9.2, 9.6, 9.9, 10.0]
+  line [3.0, 5.8, 8.4, 8.9, 9.4, 9.9, 10.0, 10.0, 10.0, 10.0]
+  line [4.0, 6.5, 8.5, 8.8, 9.1, 9.9, 10.0, 10.0, 10.0, 10.0]
+  line [3.0, 4.5, 6.5, 7.8, 8.8, 9.9, 10.0, 10.0, 10.0, 10.0]
 ```
 
-> Lines (top to bottom at `v1.5.11`): **Responsiveness & Speed**, **Cost Efficiency**, **Security & Reliability**.
+> Lines (top to bottom at `v1.6.0`): **Responsiveness & Speed**, **Cost Efficiency**, **Security & Reliability**.
 
 ---
 
-## 2. Feature-by-Feature Release Matrix (`v0.0.1` → `v1.5.14`)
+## 2. Feature-by-Feature Release Matrix (`v0.0.1` → `v1.6.0`)
 
 | Version | Capture & AI Routing | UI & Visual Appearance | Platform & Delivery | Billing, Security & License |
 |---|---|---|---|---|
-| **`v1.5.11`** *(Latest)* | **Zero audio/screen-share hooks** (removed `SystemAudioDump`, audio entitlements & display-media picker); **server DeepSeek default only** (removed BYOK, Cloud AI, Local AI) | **`Exam Assistant` default**, mandatory first-launch license screen, top-left **`Download Update`** button + **Settings → App Updates** | In-place **Download Update** installer flow + `honest-1.5.11-arm64.dmg` & `honest-1.5.11.Setup.exe` | **Strict license key gate** on launch, onboarding, & sessions (`HONEST-XXXX-XXXX-XXXX`) |
+| **`v1.6.0`** *(Latest)* | **BYOK & All AI Providers Restored** (Gemini multi-key, Groq, OpenRouter, DeepSeek, xAI, OpenAI, Local AI) | Restored **Cloud / API** & **Local AI** toggle + **Settings → API Keys** + **App Updates** | Signed & **Apple-Notarized** `honest-1.6.0-arm64.dmg` + `honest-1.6.0.Setup.exe` | **100% Free & Open Source (MIT)**; removed all paywalls & license gates |
+| **`v1.5.14`** | Whole-screen `-x` capture | **Zero-click Hover Preview** (`Teleprompter`, `Shorter`, `Bullets`, `Simpler`, `Copy`, `Auto-Write`) + sticky defaults | Apple-notarized & stapled `.dmg` | Inside-out hardened runtime signing (`9PPPUAUX9V`) |
+| **`v1.5.13`** | **Whole-screen silent `-x` capture** (no cursor selection) | Clean full-display capture | `Developer ID Application` signed (`9PPPUAUX9V`) | Persistent macOS Screen Recording permissions across builds |
+| **`v1.5.12`** | Interactive `-i` fallback on macOS | Inline **Open Screen Recording Settings** button | macOS + Windows + restored ASCII wave website | Capture telemetry (`error_logs`) |
+| **`v1.5.11`** | Zero audio/screen-share hooks (`SystemAudioDump` removed); server DeepSeek only | Top-left **`Download Update`** button + **Settings → App Updates** | In-place **Download Update** installer flow | License key gate (removed in `v1.6.0`) |
 | **`v1.5.10`** | **One-shot `/usr/sbin/screencapture`** on macOS (zero Screen Recording prompts or `GetDisplayMedia`) | Monochrome obsidian site, direct `mailto:` **Get Support**, clean `HelpView` | Public `honest-releases` `.dmg` & `.Setup.exe`, `beinghonest.here/latest.json` | Renderer `sandbox: true`, IPC allowlists, `0o600` credentials, Pages `_headers`, **Proprietary (`UNLICENSED`)** |
 | **`v1.5.9`** | Bundled AI strictly via `/api/ai/proxy` (DeepSeek) + proxy metering & refunds | `docs/success.html` retry polling | Zero embedded provider keys in `app.asar` | CI/Release `app.asar` secret scanner, strict Dodo `product_id` mapping, `payment_links` D1 table |
 | **`v1.5.8`** | Paid-only enforcement + Starter/Pro gates (`Auto-Write`, `Caps Lock LED`, `Session memory`) | Full **`HonestApp` / `window.honest`** rebrand | Public `honest-releases` repo + Windows `install.ps1` CLI installer | **Dodo Payments** checkout & Standard Webhooks (`4% + $0.40`), `X-Honest-Plan` |
@@ -61,23 +65,19 @@ xychart-beta
 
 ---
 
-## 4. System Architecture
+## 4. System Architecture (`v1.6.0` Open Source)
 
 ```mermaid
 flowchart LR
   User["Desktop App (macOS / Windows)"] -->|"1. Cmd+Enter Screenshot (One-Shot)"| OCR["Native OCR (Apple Vision / Windows.Media.Ocr)"]
-  OCR -->|"2. Prompt + OCR Text + License Key"| Worker["Cloudflare Worker (api.beinghonest.here)"]
-  Worker -->|"3. Atomic Quota Check & Metering"| D1[("Cloudflare D1 (honest-billing)")]
-  Worker -->|"4. Proxied Inference"| AI["DeepSeek API (deepseek-chat / reasoner)"]
-  Site["Website (beinghonest.here · CF Pages)"] -->|"5. Checkout"| Dodo["Dodo Payments"]
-  Dodo -->|"6. Signed Webhook (HMAC-SHA256)"| Worker
-  Worker -->|"7. License Email (hello@beinghonest.here)"| Email["Cloudflare Email Service"]
-  User -->|"8. Check Updates (latest.json)"| Site
-  User -->|"9. Download Binary"| Releases["dhairyajangir/honest-releases"]
+  OCR -->|"2a. Direct BYOK Request"| Providers["Gemini / Groq / OpenRouter / DeepSeek / xAI / OpenAI"]
+  OCR -->|"2b. Offline Mode"| Local["Local AI (Ollama / Whisper)"]
+  User -->|"3. Check Updates (latest.json)"| Site["beinghonest.here (CF Pages)"]
+  User -->|"4. Download Binary"| Releases["dhairyajangir/honest-releases"]
 ```
 
 ### Key Architectural Guarantees
-- **Zero Embedded Secrets (`v1.5.9+`)**: No AI provider keys ship inside `app.asar`; CI/Release runs `scan-packaged-secrets.js` on every build.
-- **Sandboxed Desktop Runtime (`v1.5.10`)**: `nodeIntegration: false`, `contextIsolation: true`, `sandbox: true`, explicit IPC channel allowlists in `preload.js`, `openExternal` protocol validation (`https:`, `http:`, `mailto:`), and `0o600` local credential file permissions.
-- **Server-Side Metering & Transactional Email**: Cloudflare Worker atomically increments `used_this_period` in D1 (refunding on upstream errors), enforces Starter (`150/mo`) vs. Pro (`1,000/mo`) limits, and emails license keys from `hello@beinghonest.here` via Cloudflare Email Service.
-- **Private Source, Public Binaries**: Source code stays private in `dhairyajangir/honest`, while compiled `.dmg` and `.Setup.exe` installers are served publicly from `dhairyajangir/honest-releases` via `https://beinghonest.here/latest.json`.
+- **100% Free & Open Source (MIT `v1.6.0+`)**: Full source code is public at `dhairyajangir/honest` with zero embedded API keys, subscriptions, or paywalls.
+- **Sandboxed Desktop Runtime**: `nodeIntegration: false`, `contextIsolation: true`, `sandbox: true`, explicit IPC channel allowlists in `preload.js`, `openExternal` protocol validation (`https:`, `http:`, `mailto:`), and `0o600` local credential file permissions (encrypted via OS keychain when available).
+- **Direct BYOK & Offline Local AI**: Requests go directly from your machine to your chosen provider using your own API keys, or stay 100% offline via Local AI.
+- **Signed & Apple-Notarized macOS Distribution**: Compiled `.dmg` and `.Setup.exe` installers are served publicly from `dhairyajangir/honest-releases` via `https://beinghonest.here/latest.json`.

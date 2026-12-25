@@ -4,14 +4,15 @@
 
 # Releases
 
-Public binary releases for **HONEST** (macOS Apple Silicon & Windows x64).
+Public binary releases for **HONEST** (macOS Apple Silicon & Windows x64) — **100% Free & Open Source (MIT License)**.
 
-- **Website & Pricing:** https://beinghonest.here
-- **Support & Enterprise:** hello@beinghonest.here
-- **Version Comparison (`v0.0.1` → `v1.5.14`):** [VERSION-COMPARISON.md](./VERSION-COMPARISON.md)
-- **Legal & EULA:** https://beinghonest.here/legal.html
+- **Source Code:** https://github.com/dhairyajangir/honest
+- **Website:** https://beinghonest.here
+- **Support:** hello@beinghonest.here
+- **Version Comparison (`v0.0.1` → `v1.6.0`):** [VERSION-COMPARISON.md](./VERSION-COMPARISON.md)
+- **License (MIT):** https://github.com/dhairyajangir/honest/blob/main/LICENSE
 
-## Latest Release (`v1.5.14`)
+## Latest Release (`v1.6.0`)
 
 - **macOS Terminal Installer:**
   ```bash
@@ -21,15 +22,16 @@ Public binary releases for **HONEST** (macOS Apple Silicon & Windows x64).
   ```powershell
   irm https://beinghonest.here/install.ps1 | iex
   ```
-- **macOS (Apple Silicon):** [honest-1.5.14-arm64.dmg](https://github.com/dhairyajangir/honest-releases/releases/download/v1.5.14/honest-1.5.14-arm64.dmg)
-- **Windows (x64):** [honest-1.5.14.Setup.exe](https://github.com/dhairyajangir/honest-releases/releases/download/v1.5.14/honest-1.5.14.Setup.exe)
+- **macOS (Apple Silicon, Signed & Apple-Notarized):** [honest-1.6.0-arm64.dmg](https://github.com/dhairyajangir/honest-releases/releases/download/v1.6.0/honest-1.6.0-arm64.dmg)
+- **Windows (x64):** [honest-1.6.0.Setup.exe](https://github.com/dhairyajangir/honest-releases/releases/download/v1.6.0/honest-1.6.0.Setup.exe)
 
-## Plans
+## Bring Your Own Key (BYOK) & Local AI
 
-- **Starter (`$9/mo`, 150 requests/mo):** One-shot `Cmd+Enter` capture & solve, top-aligned stealth Teleprompter, bundled AI.
-- **Pro (`$24/mo`, 1,000 requests/mo):** Everything in Starter, plus priority reasoning models, Auto-Write, Caps Lock LED signaling, and session memory.
-- **Special / Enterprise (`Custom`):** Custom monthly caps and team licensing via `hello@beinghonest.here`.
+HONEST has **no subscriptions, no paywall, and no license keys**. Configure your own API keys or offline Local AI in **Configuration** or **Settings → API Keys**:
+
+- **Cloud / BYOK Providers:** Google Gemini (with multi-key rotation), Groq, OpenRouter, DeepSeek, xAI, and OpenAI.
+- **Local AI:** Offline local model & Whisper support with zero cloud calls.
 
 ## License
 
-Proprietary Commercial Software — All Rights Reserved. See https://beinghonest.here/legal.html and https://beinghonest.here/terms.html.
+Open-Source under the **MIT License**. See [LICENSE](https://github.com/dhairyajangir/honest/blob/main/LICENSE), https://beinghonest.here/legal.html, and https://beinghonest.here/terms.html.
