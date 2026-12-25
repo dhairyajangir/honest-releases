@@ -4,15 +4,15 @@
 
 # Releases
 
-Public binary releases for **HONEST** (macOS Apple Silicon & Windows x64) — **100% Free & Open Source (MIT License)**.
+Public binary releases for **HONEST** (macOS Apple Silicon, Windows x64, and Linux x64 AppImage) — **100% Free & Open Source (MIT License)**.
 
 - **Source Code:** https://github.com/dhairyajangir/honest
 - **Website:** https://beinghonest.here
 - **Support:** hello@beinghonest.here
-- **Version Comparison (`v0.0.1` → `v1.6.1`):** [VERSION-COMPARISON.md](./VERSION-COMPARISON.md)
+- **Version Comparison (`v0.0.1` → `v1.6.2`):** [VERSION-COMPARISON.md](./VERSION-COMPARISON.md)
 - **License (MIT):** https://github.com/dhairyajangir/honest/blob/main/LICENSE
 
-## Latest Release (`v1.6.1`)
+## Latest Release (`v1.6.2`)
 
 - **macOS Terminal Installer:**
   ```bash
@@ -22,8 +22,13 @@ Public binary releases for **HONEST** (macOS Apple Silicon & Windows x64) — **
   ```powershell
   irm https://beinghonest.here/install.ps1 | iex
   ```
-- **macOS (Apple Silicon, Signed & Apple-Notarized):** [honest-1.6.1-arm64.dmg](https://github.com/dhairyajangir/honest-releases/releases/download/v1.6.1/honest-1.6.1-arm64.dmg)
-- **Windows (x64):** [honest-1.6.1.Setup.exe](https://github.com/dhairyajangir/honest-releases/releases/download/v1.6.1/honest-1.6.1.Setup.exe)
+- **Linux Terminal Installer (`AppImage`):**
+  ```bash
+  curl -fsSL https://beinghonest.here/install-linux.sh | sh
+  ```
+- **macOS (Apple Silicon, Signed & Apple-Notarized):** [honest-1.6.2-arm64.dmg](https://github.com/dhairyajangir/honest-releases/releases/download/v1.6.2/honest-1.6.2-arm64.dmg)
+- **Windows (x64):** [honest-1.6.2.Setup.exe](https://github.com/dhairyajangir/honest-releases/releases/download/v1.6.2/honest-1.6.2.Setup.exe)
+- **Linux (x64 AppImage):** [honest-1.6.2-x64.AppImage](https://github.com/dhairyajangir/honest-releases/releases/download/v1.6.2/honest-1.6.2-x64.AppImage)
 
 ## Bring Your Own Key (BYOK) & Local AI
 
