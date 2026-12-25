@@ -37,6 +37,17 @@ HONEST has **no subscriptions, no paywall, and no license keys**. Configure your
 - **Cloud / BYOK Providers:** Google Gemini (with multi-key rotation), Groq, OpenRouter, DeepSeek, xAI, and OpenAI.
 - **Local AI:** Offline local model & Whisper support with zero cloud calls.
 
+## Multi-Version & Multi-Repo Progression (`v1.5.14` → `v1.6.2`)
+
+| Version | Speed & UX | AI & Platform Reach | Privacy & Reliability | Key Milestone |
+|---|---|---|---|---|
+| **`v1.6.2`** *(Latest)* | `10/10` | `10/10` | `10/10` | **Linux (`x64 AppImage`)**, Wayland/X11 capture, `tesseract-ocr`, AppImage self-updater |
+| **`v1.6.1`** | `9.8/10` | `9.5/10` | `9.8/10` | **Working Local AI** + **Profile-Adaptive AI Customization** + zero telemetry |
+| **`v1.6.0`** | `9.5/10` | `9.1/10` | `9.5/10` | **Open Source (MIT)**, removed paywalls, restored **BYOK** + all providers |
+| **`v1.5.14`** | `9.2/10` | `8.4/10` | `9.2/10` | **Zero-click Hover Preview** + inside-out **Apple-Notarized DMG** |
+
+- **Ecosystem Sync:** [`dhairyajangir/honest`](https://github.com/dhairyajangir/honest) · [`dhairyajangir/honest-releases`](https://github.com/dhairyajangir/honest-releases) · [`dhairyajangir/homebrew-tap`](https://github.com/dhairyajangir/homebrew-tap) · [beinghonest.here](https://beinghonest.here)
+
 ## License
 
 Open-Source under the **MIT License**. See [LICENSE](https://github.com/dhairyajangir/honest/blob/main/LICENSE), https://beinghonest.here/legal.html, and https://beinghonest.here/terms.html.
